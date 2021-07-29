@@ -15,6 +15,17 @@
 * clone 메서드를 통해 객체의 원본을 복제할 수 있음 (단, Cloneable 인터페이스를 구현한다고 명시해야됨!)
 * toString() = System.out.println(인스턴스) : 객체의 정보를 String으로 출력 (재정의 하였을 때, Integer/String 클래스 제외)
 
+## 2021-07-30 (4-3~4)
+* String의 선언 방식에 따라 주소 위치가 다름 (즉, 두 개는 다른 인스턴스임) : new String - 힙 메모리, "abc" - 상수 풀에 있는 주소를 참조
+> String str1 = "abc" : 상수 풀에 위치한 abc라는 문자열을 가리키는 주소 값을 str1이 가지고 있다는 뜻!
+* 한 번 생성된 String은 불변(Immutable)이므로(final로 선언됨), 두 개의 문자열을 연결할 때(concat 메서드)는 기존의 문자열이 그대로 존재함 (메모리 낭비 우려)
+> 따라서 StringBuilder나 StringBuffer를 사용함.
+* StringBuilder 및 StringBuffer는 내부적으로 가변적 char[] 멤버변수를 갖고 있음 (문자열을 변경하거나 연결할 때 유용) -> toString으로 String 반환
+> 인스턴스를 변경하지 않고 내부 char[]를 변경하기 때문
+* **StringBuffer나 StringBuilder는 String 클래스가 아니기 때문에 따로 String 클래스의 변수에 toString 메서드로 String 값을 반환하여 출력해야함!**
+
+
+
 
 
 
