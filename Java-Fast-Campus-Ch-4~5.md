@@ -56,7 +56,28 @@
 * Stack과 Queue는 Array나 LinkedList로 구현 가능하다.
 
 ## 2021-08-02 (5-2~3)
-* 
+* Tree (비선형 자료구조) : 부모노드와 자식노드로 이루어짐 (부모노드만 있을 수도 있음), 자식노드 개수를 Degree라고 하며 주로 Binary Tree(Degree = 2) 많이 씀.
+> Binary Tree : 부모노드에 자식노드가 두 개 이하인 트리
+* Heap (Complete Binary Tree) : 자식노드가 다 있는 (Fully Complete Binary Tree) 혹은 몇 개 비어있는 (Complete Binary Tree) 구조이다.
+> Heap의 자식노드는 무조건 왼쪽부터 채워진다. (left child node)
+> Max Heap의 경우, 자식노드의 값은 부모노드의 값보다 작거나 같으면 된다.
+* Binary Search Tree : 일반 이진트리와 다르게 값들이 서로 중복되면 안된다. (Serach이기 때문에)
+> 부모의 Left 노드에는 자신보다 작은 값, Right 노드에는 자신보다 큰 값을 넣는다.
+> Binary Tree의 구조 상, 값을 찾는 속도가 2배 단위로 증가한다. 자료 검색 평균 시간 log2 (n). ( 2^(time) = n )
+* Key : 중복되지 않는 유일한 값
+* 부모를 중심으로 왼쪽 자식 -> 부모 -> 오른쪽 자식 순으로 탐색하는 것을 Inorder Traversal 탐색이라 한다.
+* 그래프(Graph) : 정점(node = vertex)과 간선(edge)로 이루어진 집합체, 각 노드 간 방향선이 있으며 각 선마다 거리(weight)가 적혀있다.
+> 방향성이 없는 경우, 두 노드 간 걸리는 시간은 양측 모두 동일하다. (weight 동일)
+* Hashing (해싱) : 검색을 위한 자료 구조, hash 함수가 나머지 연산을 통해 key의 index 값을 반환함. (자료의 위치를 알려줌)\
+  key는 유일한 값이며 이에 value 값이 쌍으로 연결됨. 
+* 실제 자료구조의 이론은 훨씬 방대하므로 대학 과정에서 좀 더 상세하고 깊게 배울 수 있음.
+* 하나의 클래스에 대해 여러 생성자를 정의하는 것을 OverLoading이라고 한다.
+* 배열의 구현에 필요한 메서드는 InsertElement, RemoveElement, AddElement 가 있다.(삽입,삭제,추가)
+
+
+
+
+
 
 
 
