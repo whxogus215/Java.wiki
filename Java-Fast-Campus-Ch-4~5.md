@@ -74,6 +74,17 @@
 * 하나의 클래스에 대해 여러 생성자를 정의하는 것을 OverLoading이라고 한다.
 * 배열의 구현에 필요한 메서드는 InsertElement, RemoveElement, AddElement 가 있다.(삽입,삭제,추가)
 
+## 2021-08-03 (5-4~5)
+* LinkedList는 크게 헤드(첫 번째 노드)에 element를 집어 넣거나, 헤드 포인터(헤드 다음, 첫번째 노드를 가리키는)를 넣는 두 가지 방법이 있다.
+* LinkedList에서는 element를 추가하거나 삭제할 때, 반드시 해당 위치의 Previous element를 알아야 한다.
+* LinkedList의 마지막 element를 null을 가리킨다.
+* LinkedList에서 Node를 삭제 시, Garbage Collector가 수거해간다.
+> 실제 LinkedList는 jdk 라이브러리에서 가져와서 사용한다.
+* 다른 패키지의 클래스를 가져올 땐 이클립스 편집기에서 해당 패키지를 Import 해준다.(자동으로 안될 시 수동으로 선언해야됨!)
+* 멤버 변수는 선언만 해도 알아서 초기화가 된다. (Int는 0, boolean은 false, 객체는 null)
+
+
+
 
 
 
