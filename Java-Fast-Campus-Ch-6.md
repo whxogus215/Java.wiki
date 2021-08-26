@@ -148,7 +148,15 @@
 * 즉, 컴퓨터에서 작업이 수행되는 것은, Thread가 CPU의 일부를 점유(할당)함으로써 이루어지며,\
   두 개의 Thread가 동시에 작업될 때는 번갈아가면서 Switch 되는 것이다. (순차적으로 진행되는 거지, 동시에 점유하는 것이 아님!)
 * 멀티 Thread를 할 경우 Main Thread와 수행속도 차이가 발생할 수 있는데, 이 때 join()을 사용하면 두 Thread가 끝날 때 까지 Main Thread가 돌아가지 않는다!
+* Thread 클래스의 주된 동작기능는 run() 메서드를 재정의하여 이 안에 구현되며, 선언 뒤 start() 메서드를 통해 동작이 시행된다!
 
+## 2021-08-26 (6-22)
+* 하나의 리소스를 여러 Thread가 접근하려할 때, 두 개 이상의 Thread가 접근할 수 없도록 Critical Section이 존재한다.
+> Critical Section에는 메서드 등이 들어갈 수 있다.
+* **semaphore(시스템 객체)** 를 얻은 Thread는 get()/release()를 통해 Critical Section에 들어갈 수 있으며, 나머지 Thread는 Blocking(대기) 상태가 된다.
+* 멀티 Thread가 진행될 때, Synchronized를 걸면 다른 Thread가 Synch한 객체의 메서드 사용을 방해할 수 없다! (멀티 Thread의 동기화)\
+  (Thread 및 메서드의 동시 수행을 방지할 수 있음 - ch6-22 Bank 예제 참고)
+> 동기화란 두개의 Thread가 동시에 같은 객체에 접근할 때 오류가 발생하는 것을 말한다. (Thread 및 메서드의 동시 수행을 방지할 수 있음 - ch6-22 Bank 예제 참고)
 
 
 
